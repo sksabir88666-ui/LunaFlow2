@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LunaFlow - পিরিয়ড ও স্বাস্থ্য ট্র্যাকার</title>
+    <meta name="description" content="একটি আধুনিক পিরিয়ড ট্র্যাকার এবং স্বাস্থ্য ব্যবস্থাপনা অ্যাপ যা আপনার পিরিয়ড, ওভাুলেশন, BMI এবং ব্লাড রিপোর্ট ট্র্যাক করতে সাহায্য করে।" />
+    <meta name="theme-color" content="#9333ea" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/2913/2913564.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(registration => {
+              console.log('SW registered: ', registration);
+            })
+            .catch(registrationError => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+    </script>
+  </body>
+</html>
+

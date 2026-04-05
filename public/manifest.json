@@ -1,0 +1,23 @@
+{
+  "name": "LunaFlow - পিরিয়ড ও স্বাস্থ্য ট্র্যাকার",
+  "short_name": "LunaFlow",
+  "description": "একটি আধুনিক পিরিয়ড ট্র্যাকার এবং স্বাস্থ্য ব্যবস্থাপনা অ্যাপ যা আপনার পিরিয়ড, ওভাুলেশন, BMI এবং ব্লাড রিপোর্ট ট্র্যাক করতে সাহায্য করে।",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#9333ea",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
